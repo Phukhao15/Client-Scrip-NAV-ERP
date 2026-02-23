@@ -22,10 +22,10 @@ $pdoErp = null;
 // ---------------------------------------------
 // 1. เชื่อมต่อ NAV (SQL Server)
 // ---------------------------------------------
-$NAV_SERVER   = "192.168.50.213,53017";
-$NAV_DB       = "ITG2016";
-$NAV_USER     = "dbreader";
-$NAV_PASS     = "ouj8nvisylzjko@ITG"; 
+$NAV_SERVER   = "xxx";
+$NAV_DB       = "xxx";
+$NAV_USER     = "xxxx";
+$NAV_PASS     = "xxx"; 
 
 try {
     $pdoNav = new PDO(
@@ -40,12 +40,12 @@ try {
 // ---------------------------------------------
 // 2. เชื่อมต่อ ERPNext (MariaDB/MySQL)
 // ---------------------------------------------
-// ข้อสังเกต: IP 172.16.200.190 ต้องแน่ใจว่าเครื่อง Web Server (ที่รันไฟล์นี้) มองเห็น IP นี้
-$ERP_SERVER = "172.16.200.190"; 
-$ERP_PORT   = "3306";
-$ERP_DB     = "_1bd3e0294da19198";
-$ERP_USER   = "erpnext";
-$ERP_PASS   = "nui1998"; 
+
+$ERP_SERVER = "x"; 
+$ERP_PORT   = "x";
+$ERP_DB     = "x";
+$ERP_USER   = "x";
+$ERP_PASS   = "x"; 
 
 try {
     $pdoErp = new PDO(
@@ -64,11 +64,11 @@ try {
 // ---------------------------------------------
 // 🔌 ERPNext 2 (Target: 197 - New System)
 // ---------------------------------------------
-$ERP2_SERVER = "172.16.200.197"; // <--- แก้ IP เป็น 197 ตามโจทย์
-$ERP2_PORT   = "3306";
-$ERP2_DB     = "_1bd3e0294da19198"; // <--- !!! ใส่ชื่อ Database ของเครื่อง 197 (ดูใน site_config.json)
-$ERP2_USER   = "erpnext";       // <--- User DB
-$ERP2_PASS   = "nui1998";   // <--- !!! ใส่รหัสผ่าน DB ของเครื่อง 197
+$ERP2_SERVER = "x"; // <--- แก้ IP เป็น 197 ตามโจทย์
+$ERP2_PORT   = "x";
+$ERP2_DB     = "x"; // <--- !!! ใส่ชื่อ Database ของเครื่อง 197 (ดูใน site_config.json)
+$ERP2_USER   = "x";       // <--- User DB
+$ERP2_PASS   = "x";   // <--- !!! ใส่รหัสผ่าน DB ของเครื่อง 197
 
 try {
     $pdoErp2 = new PDO(
